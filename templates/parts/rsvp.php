@@ -6,6 +6,9 @@
         Please fill out the short form to RSVP, we hope you can make it!
     </p>
 
+    <hr/>
+    <h2><span>R&eacute;pondez s'il vous pla&icirc;t</span></h2>
+
     <form class="rsvp-form" action="" autocomplete="off">
 
         <ul class="form">

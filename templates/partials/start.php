@@ -11,7 +11,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         <!-- CSS -->
-        <link rel="stylesheet" href="{exp:cache_buster file='/static/css/screen.css'}" />
+        <link rel="stylesheet" href="/static/css/screen.css" />
 
         <!-- ICONS -->
         <link rel="icon" type="image/x-icon" href="/static/images/icons/favicon.ico" />
@@ -23,21 +23,9 @@
         <script type="text/javascript" src="//use.typekit.net/xhn5ace.js"></script>
         <script type="text/javascript">try{Typekit.load();}catch(e){}</script>
 
-        <!-- ANALYTICS -->
-        <script type="text/javascript">
-            var _gaq = _gaq || [];
-            _gaq.push(['_setAccount', 'UA-XXXXXXXX-X']);
-            _gaq.push(['_trackPageview']);
-            (function() {
-                var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-                ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-                var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-            })();
-        </script>
-
     </head>
 
-    <body class="{embed:body_class}" dir="ltr">
+    <body dir="ltr">
 
         <div class="header" role="banner">
             <div class="wrapper">
@@ -54,9 +42,9 @@
 
                 <div class="nav_pri">
                     <ul>
-                        <li class="cur"><a href="#us-and-ny">Us &amp; New York</a></li>
-                        <li><a href="#our-party">Our Party</a></li>
-                        <li><a href="#rsvp">RSVP</a></li>
+                        <li class="cur"><a class="nav" href="#us-and-ny">Us &amp; New York</a></li>
+                        <li><a class="nav" href="#our-party">Our Party</a></li>
+                        <li><a class="nav" href="#rsvp">RSVP</a></li>
                     </ul>
                 </div><!-- //.nav_pri -->
 
@@ -65,3 +53,5 @@
 
         <div class="main" role="main">
             <div class="wrapper">
+
+                <div class="content_pri">

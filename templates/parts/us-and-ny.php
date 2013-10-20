@@ -13,7 +13,7 @@
         <figcaption>Wollaton Park overlooking the lake</figcaption>
     </figure>
     <p>
-        After a lovely walk through the grounds of Wollaton park with <a href="http://chri.sr/PYfZ">Archie</a> we arrived at the back  overlooking the lake. After a quick dash into the woods Chris reappeared, got down on one knee and popped the question. A short <em>"Yes"</em> later and we toasted the occation with a glass of bubbly and a picnik .
+        After a lovely walk through the grounds of Wollaton park with <a href="http://chri.sr/PYfZ">Archie</a> we arrived at the back, overlooking the lake. After a quick dash into the woods (to retrieve a picnik) Chris reappeared, got down on one knee and popped the question. A short <em>"Yes"</em> later and we toasted the occation with a glass of bubbly and a bite to eat.
     </p>
 
 
@@ -35,13 +35,13 @@
         <img src="/static/images/office.jpg" class="office" />
         <figcaption>City Clerk's Office NY</figcaption>
     </figure>
-    <p>On <strong>February 5th 2014</strong> we'll share our vows and wed at the City Clerk's Office in Manhatten. We plan on celebrating our first day as married couple by taking in some of the sights and sounds of The Big Apple.</p>
+    <p>On Wednesday the February 5th 2014 we'll share our vows and wed at the City Clerk's Office in Manhatten. We plan on celebrating our first day as married couple by taking in some of the sights and sounds of The Big Apple.</p>
     <hr/>
     <figure class="left">
         <img src="http://upload.wikimedia.org/wikipedia/commons/8/80/NYC_wideangle_south_from_Top_of_the_Rock.jpg" />
         <figcaption>The view from the Rockefeller Center</figcaption>
     </figure>
-    <p>We'll be seeing as much of the city as we can. We already have tickets for amazing views from the Top of the Rock at the Rockefeller Center but also on our list is Central Park, The Statue Of Liberty, Grand Cetral Station and Brookyln Bridge to name just a few&hellip;</p>
+    <p>We'll be seeing as much of the city as we can. We already have tickets for the "Top of the Rock"; the amazing views from the Top of the Rock at the Rockefeller Center but also on our list is Central Park, The Statue Of Liberty, Grand Cetral Station and Brookyln Bridge to name just a few&hellip;</p>
 
     <hr>
     <p>Then a couple of days later we'll arrive back home and would love to celebrate with you at <a href="#our-party">our party</a>...</p>

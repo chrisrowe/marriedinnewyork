@@ -10,7 +10,7 @@
         <img src="/static/images/ruddington.jpg" />
         <figcaption>Ruddington Grange Golf Club</figcaption>
     </figure>
-    <p>We'll be celebrating how we know best; by eating, drinking and dancing with our family and friends. Please use the <a href="#rsvp">RSVP form</a> below and let us know you'll be coming. We hope to see you there!</p>
+    <p>We'll be celebrating how we know best; by eating, drinking and dancing with our family and friends. Please use the <a href="#rsvp">RSVP form</a> and let us know you'll be coming. We hope to see you there!</p>
     <hr>
     <h2><span>Finding Us</span></h2>
     <figure class="right">
