@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.71.0/config-schema.json",
+  "name": "marriedinnewyork",
+  // Set CLOUDFLARE_ACCOUNT_ID when deploying: npx wrangler deploy
+  "main": "src/index.js",
+  "compatibility_date": "2026-03-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "marriedinnewyork.co.uk", "custom_domain": true },
+    { "pattern": "www.marriedinnewyork.co.uk", "custom_domain": true }
+  ],
+  // Only public/ is published. design/ stays in the repo.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  }
+}
