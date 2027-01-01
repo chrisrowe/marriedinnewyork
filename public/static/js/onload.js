@@ -22,24 +22,10 @@ $(document).ready(function(){
         return false;
     });
 
-    // AJAX SUBMIT FORM
+    // RSVPS ARE CLOSED: TELL VISITORS, SEND NOTHING
     $('.rsvp-form').submit(function (e) {
         e.preventDefault();
-        $.getJSON(
-        this.action + "?callback=?",
-        $(this).serialize(),
-        function (data) {
-            if (data.Status === 400) {
-                alert("Error: " + data.Message);
-            } else { // 200
-                if ($("html").hasClass("touch")){
-                    $('html,body').animate({ scrollTop: $(".rsvp-form").offset().top }, 1000);
-                }
-                $(".rsvp-form input, .rsvp-form textarea").attr("disabled", "disabled");
-                $(".rsvp-form").addClass("complete");
-                $(".rsvp-form .thanks").removeClass("hidden");
-            }
-        });
+        alert("This site isn't active any more, so your RSVP hasn't been sent.");
     });
 
 });
